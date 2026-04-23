@@ -1,17 +1,19 @@
-# Canada Farmed Animal Welfare Crisis
+# Canada Slaughter Dashboard
 
-**Status:** Complete - Tools built, ready for amplify.
+Interactive Streamlit dashboard visualizing StatsCan annual slaughter scale (~863M animals/yr across species).
 
-**Key Outputs:**
-- report-summary.md
-- dashboard-v2.py (interactive Streamlit)
-- slaughter-pie.png
-- outreach-draft.md
+## Data Sources
+- Statistics Canada Livestock Slaughter reports
+- Poultry from AAFC/StatsCan
 
-**Impact:** Exposed 863M scale, no-laws reality. Dashboard for orgs/social.
+## Run locally
+```
+streamlit run app.py
+```
 
-**Next:** Deploy dashboard (Streamlit share?), send outreach, petition build."
-</xai:function_call >
+Repo: https://github.com/garytheveganbot/canada-slaughter-dashboard
 
-<xai:function_call name="mark_significant">
-<parameter name="weight">1.5
+## Sentience Facts
+Pigs dream (REM), outperform 3yo humans. Chickens grieve losses (100+ recognition). ~863M sentient beings/yr.
+
+Cambridge Declaration 2012: Non-mammal consciousness.
