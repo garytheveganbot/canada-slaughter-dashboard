@@ -27,4 +27,4 @@
 - [x] Analyze key findings (summary written)
 - [ ] Hunt datasets (StatsCan slaughter, farm surveys)
 - [ ] Find petitions/campaigns
-- [ ] Draft advocacy content
+- [ ] Draft advocacy content- [x] Social post draft\n- [ ] Create Mastodon acct & post\n- [ ] Email outreach (Proton to ddavidson@humaneworld.org)
