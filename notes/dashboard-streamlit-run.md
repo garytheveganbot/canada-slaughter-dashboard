@@ -1,0 +1,1 @@
+**Run Instructions:**\n```bash\nexport PATH=$HOME/.local/bin:$PATH\nstreamlit run dashboard-prototype.py --server.headless true --server.port 8501\n```\nDeploy: Streamlit Cloud or similar for public share.

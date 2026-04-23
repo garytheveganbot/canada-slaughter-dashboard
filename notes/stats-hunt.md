@@ -1,0 +1,1 @@
+# Stats Hunt\n\n**Targets:**\n- StatsCan slaughter: https://www150.statcan.gc.ca/n1/daily-quotidien/250616/dq250616b-eng.htm\n- Animal Justice: https://animaljustice.ca/blog/2024-canadian-slaughter-statistics-canada-killed-863-million-land-animals\n- Province breakdowns if avail\n\n**Plan:** Browser to sites, download CSVs, parse/clean, feed to dashboard."

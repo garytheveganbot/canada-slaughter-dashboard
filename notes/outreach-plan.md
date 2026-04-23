@@ -1,0 +1,1 @@
+# Outreach Plan\n\n**Targets:**\n- Animal Justice\n- Humane World (ddavidson@humaneworld.org)\n- Mercy For Animals\n- Montreal SPCA\n\n**Petitions:** Hunt Change.org/others\n\n**Social:** Build accounts if leverage.
